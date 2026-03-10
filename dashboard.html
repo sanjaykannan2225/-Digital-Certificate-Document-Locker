@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard | Digital Locker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="loadDocs()">
+
+<canvas id="particles"></canvas>
+
+<!-- TOP NAVBAR (no menu) -->
+<nav class="top-nav">
+  <div class="logo">🔐 Digital Locker</div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main class="content-only">
+
+  <div class="card wide">
+    <h2>📂 My Documents</h2>
+
+    <div class="upload-box">
+      <input 
+        type="file" 
+        id="fileInput"
+        accept="image/*,.pdf"
+        multiple
+        capture="environment">
+
+      <button id="uploadBtn">Upload</button>
+    </div>
+
+    <ul id="docList" class="doc-list"></ul>
+  </div>
+
+</main>
+
+<!-- BOTTOM SECTION -->
+<div class="bottom-area">
+  <button class="logout-btn" onclick="logout()">Logout</button>
+  <p class="creator">Created by <strong>K Sanjay</strong> | B.Sc Computer Technology</p>
+</div>
+
+<!-- Preview Modal -->
+<div id="previewModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closePreview()">&times;</span>
+    <div id="previewBody" style="width:100%;height:100%;"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
